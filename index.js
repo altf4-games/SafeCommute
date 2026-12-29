@@ -1,4 +1,4 @@
-const apiKey = "pCKjhiDCnrgyjAqbqaeEMeJYmenJGWz6";
+const apiKey = window.APP_CONFIG.TOMTOM_API_KEY;
 const TRAFFIC_INCIDENTS_STYLE = "s0";
 const TRAFFIC_FLOW_STYLE = "2/flow_relative-light";
 

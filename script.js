@@ -28,7 +28,7 @@ let marker;
 
 function fetchWeather(location) {
   // Replace the location with the destination (you can enhance this by geocoding later)
-  const apiKey = "7d273806546e4e64aed52511242003";
+  const apiKey = window.APP_CONFIG.WEATHER_API_KEY;
   const apiUrl = `https://api.weatherapi.com/v1/current.json?key=${apiKey}&q=${location}&aqi=no`;
 
   fetch(apiUrl)
